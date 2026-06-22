@@ -32,7 +32,7 @@ This project is a Spring Boot REST API for a professional social media platform.
 * Spring Data JPA
 * Lombok
 * Hibernate Validation
-* MySQL
+* Postgresql
 * Maven
 
 ## Project Structure
